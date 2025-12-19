@@ -1,0 +1,75 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(at 20% 20%, #1d4ed8, transparent 45%),
+                radial-gradient(at 80% 30%, #7c3aed, transparent 45%),
+                radial-gradient(at 50% 80%, #0f766e, transparent 45%),
+                #020617;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    text-align: center;
+}
+
+.portal-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.5);
+}
+
+/* Vertical Buttons */
+.portal-buttons {
+    display: flex;
+    flex-direction: column; /* vertical stack */
+    gap: 20px;
+    align-items: center;
+}
+
+/* Portal Buttons */
+.portal-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 200px; /* fixed width */
+    text-align: center;
+}
+
+.portal-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .portal-btn {
+        width: 160px;
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .portal-title {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+}
